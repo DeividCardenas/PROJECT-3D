@@ -8,6 +8,8 @@ import Ejercicio4 from "./pages/Ejercicio4";
 import Ejercicio5 from "./pages/Ejercicio5";
 import Luces from "./pages/Luces";
 import Laboratorio1 from "./pages/Laboratorio1";
+import Laboratorio2 from "./pages/Laboratorio2";
+import Laboratorio3 from "./pages/Laboratorio3";
 
 
 const routes = [
@@ -19,6 +21,8 @@ const routes = [
   { path: "ejercicio5", element: <Ejercicio5 /> },
   { path: "luces", element: <Luces /> },
   { path: "laboratorio1", element: <Laboratorio1 /> },
+  { path: "laboratorio2", element: <Laboratorio2 /> },
+  { path: "laboratorio3", element: <Laboratorio3 /> },
 
 ];
 

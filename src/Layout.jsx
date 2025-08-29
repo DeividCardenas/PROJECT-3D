@@ -35,6 +35,8 @@ function Layout() {
                 </Dropdown.Toggle>
                 <Dropdown.Menu>
                   <Dropdown.Item href="/laboratorio1">Albedo - Alpha - Transparent</Dropdown.Item>
+                  <Dropdown.Item href="/laboratorio2">Metalness - Roughness</Dropdown.Item>
+                  <Dropdown.Item href="/laboratorio3">ChessGame </Dropdown.Item>
                 </Dropdown.Menu>
               </Dropdown>
             </Nav>
@@ -47,8 +49,8 @@ function Layout() {
         fluid
         className="flex-grow-1 p-4"
         style={{
-          backgroundColor: "black", 
-          color: "white",          
+          backgroundColor: "black",
+          color: "white",
         }}
       >
         <AnimatePresence mode="wait">
